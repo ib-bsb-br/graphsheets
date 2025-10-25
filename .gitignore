@@ -1,3 +1,8 @@
+*.exe
+*.ilk
+*.obj
+*.pdb
+
 ### IntelliJ IDEA ###
 out/
 !**/src/main/**/out/
@@ -30,3 +35,12 @@ bin/
 
 target/
 graphsheet-yew/
+node_modules/
+
+index.js
+index.wasm
+package-lock.json
+_*
+main.js
+old/**
+compile/
